@@ -1,0 +1,52 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Mysora Client",
+  "version": "1.0.0",
+  "identifier": "xyz.colorwall.mysoraclient",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Mysora Client",
+        "width": 1024,
+        "height": 640,
+        "minWidth": 900,
+        "minHeight": 560,
+        "resizable": false,
+        "decorations": false,
+        "transparent": false,
+        "center": true,
+        "visible": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+"targets": ["nsis", "appimage", "deb"],
+
+    "icon": [
+      "icons/icon.png",
+      "icons/icon.ico"
+    ],
+    "publisher": "Airaeon",
+    "homepage": "https://discord.gg/mysora",
+    "shortDescription": "Mysora Client Launcher",
+    "longDescription": "Premium cheat & live injection engine for Stumble Guys.",
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "installerIcon": "icons/icon.ico",
+        "displayLanguageSelector": false,
+        "languages": ["English"],
+        "installerHooks": "./installer.nsh"
+      }
+    }
+  }
+}
